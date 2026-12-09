@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Donate | Little Witch AOV</title>
+
+    <meta name="description"
+          content="Ủng hộ Little Witch AOV phát triển cộng đồng Liên Quân Mobile.">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#" class="brand">
+        <div class="brand-icon">✦</div>
+        <div>
+            <h2>LITTLE WITCH</h2>
+            <span>AOV COMMUNITY</span>
+        </div>
+    </a>
+
+    <a href="#donate" class="header-button">
+        Donate ♥
+    </a>
+</header>
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="hero">
+        <div class="hero-tag">✦ SUPPORT OUR COMMUNITY ✦</div>
+
+        <h1>
+            LITTLE WITCH
+            <span>AOV DONATE</span>
+        </h1>
+
+        <p>
+            Mỗi sự ủng hộ của bạn đều góp phần giúp
+            Little Witch AOV phát triển và mang đến
+            nhiều nội dung thú vị hơn.
+        </p>
+
+        <a href="#donate" class="primary-button">
+            ỦNG HỘ NGAY ♥
+        </a>
+
+        <div class="hero-decoration">✧</div>
+    </section>
+
+
+    <!-- STATISTICS -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <span>TỔNG ỦNG HỘ</span>
+            <strong id="total-donated">0đ</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>LƯỢT DONATE</span>
+            <strong id="total-donations">0</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>NGƯỜI ỦNG HỘ</span>
+            <strong id="total-donors">0</strong>
+        </div>
+
+    </section>
+
+
+    <!-- DONATE -->
+
+    <section class="section" id="donate">
+
+        <div class="section-heading">
+            <span>01 — SUPPORT</span>
+            <h2>Gửi sự ủng hộ của bạn</h2>
+            <p>Hãy chọn số tiền bạn muốn đóng góp.</p>
+        </div>
+
+        <div class="panel donate-panel">
+
+            <h3>Chọn số tiền</h3>
+
+            <div class="amount-grid">
+
+                <button class="amount-option active"
+                        data-amount="10000">10.000đ</button>
+
+                <button class="amount-option"
+                        data-amount="20000">20.000đ</button>
+
+                <button class="amount-option"
+                        data-amount="50000">50.000đ</button>
+
+                <button class="amount-option"
+                        data-amount="100000">100.000đ</button>
+
+                <button class="amount-option"
+                        data-amount="200000">200.000đ</button>
+
+                <button class="amount-option"
+                        data-amount="500000">500.000đ</button>
+
+            </div>
+
+            <label for="custom-amount">
+                Hoặc nhập số tiền khác
+            </label>
+
+            <div class="input-money">
+                <input
+                    id="custom-amount"
+                    type="number"
+                    min="10000"
+                    max="50000000"
+                    placeholder="Nhập số tiền"
+                >
+                <span>VNĐ</span>
+            </div>
+
+            <label for="donor-name">Tên hiển thị</label>
+
+            <input
+                id="donor-name"
+                type="text"
+                maxlength="40"
+                placeholder="Nhập tên của bạn"
+            >
+
+            <label for="donor-message">Lời nhắn</label>
+
+            <textarea
+                id="donor-message"
+                maxlength="200"
+                placeholder="Gửi lời nhắn đến Little Witch AOV..."
+            ></textarea>
+
+            <label class="anonymous-option">
+                <input type="checkbox" id="anonymous">
+                Ẩn danh trên bảng xếp hạng
+            </label>
+
+            <div class="selected-total">
+                <span>Số tiền ủng hộ</span>
+                <strong id="selected-total">10.000đ</strong>
+            </div>
+
+            <button id="donate-button" class="primary-button full">
+                TẠO MÃ THANH TOÁN ♥
+            </button>
+
+            <p class="secure-note">
+                ♡ Thanh toán an toàn qua ứng dụng ngân hàng
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAYMENT -->
+
+    <section class="section hidden" id="payment-section">
+
+        <div class="section-heading">
+            <span>02 — PAYMENT</span>
+            <h2>Hoàn tất thanh toán</h2>
+            <p>Quét mã QR bằng ứng dụng ngân hàng của bạn.</p>
+        </div>
+
+        <div class="panel payment-panel">
+
+            <div id="payment-status" class="status waiting">
+                Đang chờ thanh toán...
+            </div>
+
+            <img id="qr-image" src="" alt="Mã QR thanh toán">
+
+            <h3 id="payment-amount">0đ</h3>
+
+            <p>Ngân hàng: Vietcombank</p>
+
+            <div class="transfer-code">
+                <span>Nội dung chuyển khoản</span>
+                <strong id="transfer-code">---</strong>
+
+                <button id="copy-code" class="secondary-button">
+                    Sao chép
+                </button>
+            </div>
+
+            <p class="payment-instruction">
+                Vui lòng chuyển đúng số tiền và nội dung
+                được hiển thị để hệ thống tự động xác nhận.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEADERBOARD -->
+
+    <section class="section" id="leaderboard">
+
+        <div class="section-heading">
+            <span>03 — HALL OF FAME</span>
+            <h2>Donation Leaderboard</h2>
+            <p>Những người đã đồng hành cùng Little Witch AOV.</p>
+        </div>
+
+        <div class="panel">
+
+            <div class="leaderboard-top">
+                <div>HẠNG</div>
+                <div>NGƯỜI ỦNG HỘ</div>
+                <div>TỔNG TIỀN</div>
+            </div>
+
+            <div id="leaderboard-list">
+                <p class="empty-state">
+                    Đang tải bảng xếp hạng...
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECENT DONATIONS -->
+
+    <section class="section" id="recent">
+
+        <div class="section-heading">
+            <span>04 — RECENT SUPPORT</span>
+            <h2>Ủng hộ gần đây</h2>
+        </div>
+
+        <div class="panel">
+            <div id="recent-list">
+                <p class="empty-state">
+                    Đang tải lịch sử...
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <div class="footer-logo">LITTLE WITCH AOV</div>
+
+    <p>
+        Thank you for supporting our community ♥
+    </p>
+
+    <span>© 2026 Little Witch AOV. All rights reserved.</span>
+</footer>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
